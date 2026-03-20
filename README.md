@@ -1,2 +1,3 @@
-# auto-security-scanner-ak8x
-Automated issue comment bot repository
+# Auto Security Scanner Ak8X
+
+Automated issue comment bot repository.
